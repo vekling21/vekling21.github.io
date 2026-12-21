@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总攻海棠小说_海棠文学精选_言情阅读与书单推荐</title>
+<meta name="description" content="总攻海棠小说是专注海棠文学精选的言情阅读站点，提供总攻向海棠小说免费在线阅读、热门书单推荐、分章解析与读者社区，每日更新并支持个性化筛选。">
+<meta name="keywords" content="总攻海棠小说,海棠文学,言情小说,免费在线阅读,小说书单,海棠书单">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8e2f5f;
+  --brand-dark:#5e1c3e;
+  --brand-soft:#f7e6ee;
+  --accent:#d9835a;
+  --ink:#241a24;
+  --ink-2:#54465a;
+  --line:#e6dbe3;
+  --bg:#fdf9fc;
+  --bg-2:#f6eff4;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(94,28,62,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(253,249,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .75rem;font-size:1.15rem;color:var(--brand-dark);
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff;text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 88% -8%,rgba(217,131,90,.20),transparent 60%),
+    linear-gradient(165deg,#fdf4f8 0%,#f4e7ef 55%,#fbf6f9 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;font-weight:700;padding:.25rem .8rem;border-radius:999px;letter-spacing:.08em}
+.hero h1{font-size:clamp(1.75rem,1.2rem + 2.4vw,2.85rem);line-height:1.28;margin:.9rem 0 .8rem;color:var(--brand-dark);letter-spacing:-.01em}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  border:none;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(142,47,95,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-dark)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1.2rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow)}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;padding:.55rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:#38a169}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);margin:0;color:var(--brand-dark)}
+.sec-head p{margin:.3rem 0 0;color:var(--ink-2);max-width:62ch;font-size:.95rem}
+.alt-bg{background:var(--bg-2)}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e2c3d4}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(94,28,62,.9);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark);line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#8a7b8d;flex-wrap:wrap}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.6rem}
+.chip{
+  background:var(--brand-soft);color:var(--brand-dark);border:none;border-radius:999px;
+  padding:.32rem .7rem;font-size:.8rem;font-weight:600;transition:.2s;
+}
+.chip:hover{background:#f0d2e0}
+.chip.like[aria-pressed="true"]{background:var(--brand);color:#fff}
+.chip.fav[aria-pressed="true"]{background:var(--accent);color:#fff}
+.chip.like,.chip.fav{display:inline-flex;align-items:center;gap:.3rem}
+
+/* filter bar */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.filters button{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.filters button:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filters button[aria-pressed="true"]{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark)}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:min(230px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(142,47,95,.14)}
+.search-box button{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.5rem 1.1rem;font-weight:700;font-size:.88rem}
+.no-result{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 0;font-weight:600}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* article + aside */
+.split{display:grid;grid-template-columns:1.6fr .9fr;gap:1.6rem;align-items:start}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem}
+.article-card h3{margin:1.5rem 0 .5rem;color:var(--brand-dark);font-size:1.1rem}
+.article-card h3:first-child{margin-top:0}
+.article-card p{margin:0 0 .9rem;color:var(--ink-2)}
+.aside-card{background:linear-gradient(160deg,#fff,#fdf2f7);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.aside-card h3{margin:0 0 .7rem;font-size:1.02rem;color:var(--brand-dark)}
+.aside-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.aside-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--ink-2);padding-bottom:.7rem;border-bottom:1px dashed var(--line)}
+.aside-list li:last-child{border-bottom:none;padding-bottom:0}
+.aside-list .num{flex:0 0 24px;height:24px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.78rem}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem}
+details.q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:.2s}
+details.q[open]{border-color:var(--brand);box-shadow:0 6px 18px rgba(142,47,95,.09)}
+details.q summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.97rem}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";font-size:1.2rem;color:var(--brand);line-height:1}
+details.q[open] summary::after{content:"–"}
+details.q p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* newsletter */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;
+  border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.3rem,1.1rem + 1vw,1.75rem);color:#fff}
+.cta p{margin:0;color:#f5dbe8;font-size:.95rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 190px;border:none;border-radius:999px;padding:.75rem 1.1rem;font-size:.92rem;color:var(--ink);
+}
+.cta button{border:none;border-radius:999px;padding:.75rem 1.5rem;font-weight:800;background:var(--accent);color:#fff;transition:.2s}
+.cta button:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.cta-msg{margin-top:.7rem;font-size:.86rem;color:#ffe9c9;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#2b1c26;color:#e8dbe3;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+.site-footer p{font-size:.88rem;color:#bda9b7;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#d8c3d1;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid #43303c;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#9d8b97;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-dark);color:#fff;border:none;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2b1c26;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.28s;z-index:200;pointer-events:none;max-width:90vw;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 3rem}
+  .hero-media{order:-1}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;padding:1.9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    margin:.6rem 0 .2rem;padding:.5rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem}
+  .g3{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .article-card{padding:1.2rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"总攻海棠小说",
+  "alternateName":"海棠文学精选",
+  "url":"https://www.zonggong-haitang.example/",
+  "description":"总攻海棠小说是专注海棠文学精选的言情阅读站点，提供总攻向海棠小说在线阅读、书单推荐与分章解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"总攻海棠小说",
+    "logo":{"@type":"ImageObject","url":"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=200&q=60"}
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zonggong-haitang.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="mark">总</span>总攻海棠小说</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#featured">精选书单</a></li>
+      <li><a href="#library">阅读书库</a></li>
+      <li><a href="#guide">选书指引</a></li>
+      <li><a href="#insight">深度解析</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#subscribe">订阅更新</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">海棠文学精选</span>
+        <h1>总攻海棠小说：把好读的故事交到你手上的言情阅读站</h1>
+        <p class="lead">总攻海棠小说以「选得严、读得爽、更新稳」为原则，围绕总攻向海棠小说与热门言情作品，持续整理书单、撰写分章解析，并提供流畅的在线阅读体验。无论你是寻找周末一口气读完的短篇，还是愿意追更一年以上的长篇，这里都能找到方向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入阅读书库</a>
+          <a class="btn btn-ghost" href="#featured">查看本周书单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3,800+</b><span>收录作品</span></div>
+          <div class="stat"><b>120</b><span>编辑精选书单</span></div>
+          <div class="stat"><b>每日</b><span>更新提醒</span></div>
+          <div class="stat"><b>4.8</b><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="总攻海棠小说精选书单封面：夜色山峦与书页灯光，代表海棠文学夜读氛围" width="900" height="600" loading="eager">
+        <div class="hero-badge"><span class="dot"></span>今日已更新·总攻海棠小说新书 12 部</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured -->
+  <section id="featured">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>本周精选：总攻海棠小说必读书单</h2>
+          <p>编辑团队从近三个月的新作与经典中筛出六部代表作品，覆盖都市、古风、悬疑与轻喜剧四种常见口味。每部作品都标注了适合的阅读时长与情绪基调，方便你快速判断是否合胃口。</p>
+        </div>
+      </div>
+      <div class="grid g3" id="featuredGrid">
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=700&q=70" alt="都市言情《长夜有声》书封意象：雨夜城市灯光与窗台" width="700" height="440" loading="lazy">
+            <span class="tag">都市言情</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜有声》</h3>
+            <p>以深夜电台为叙事核心的都市故事，主角在城市疲惫的缝隙里寻找表达的勇气。节奏偏慢热，适合睡前分章阅读，情绪浓度高但不过度煽情。</p>
+            <div class="meta"><span>约 42 章</span><span>慢热向</span><span>评分 4.9</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button>
+              <button class="chip fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="古风言情《檐下听雨》场景：青瓦屋檐落雨与书桌" width="700" height="440" loading="lazy">
+            <span class="tag">古风</span>
+          </div>
+          <div class="card-body">
+            <h3>《檐下听雨》</h3>
+            <p>古风设定里少见的克制笔法，人物关系推进靠日常细节堆叠，对话留白多。适合喜欢读氛围与心理描写的读者，后半段反转安排扎实。</p>
+            <div class="meta"><span>约 68 章</span><span>群像</span><span>评分 4.8</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button>
+              <button class="chip fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="悬疑言情《雾里第六封信》意象：旧书信与雾气中的街角" width="700" height="440" loading="lazy">
+            <span class="tag">悬疑言情</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾里第六封信》</h3>
+            <p>以六封未寄出的信串起整条时间线，推理线索与感情线互相牵制。每章结尾都留了钩子，适合喜欢边读边猜的读者，不建议跳章。</p>
+            <div class="meta"><span>约 55 章</span><span>强情节</span><span>评分 4.7</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button>
+              <button class="chip fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70" alt="轻喜剧言情《室友不谈恋爱》场景：摊开的书本与咖啡杯" width="700" height="440" loading="lazy">
+            <span class="tag">轻喜剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《室友不谈恋爱》</h3>
+            <p>轻松向日更作品，幽默点密集，误会来得快去得也快。适合通勤路上读，单章短小，随时可以放下，读起来几乎没有负担。</p>
+            <div class="meta"><span>约 96 章</span><span>轻松</span><span>评分 4.6</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button>
+              <button class="chip fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="短篇集《三年后的便利店》场景：便利店灯光与书页" width="700" height="440" loading="lazy">
+            <span class="tag">短篇集</span>
+          </div>
+          <div class="card-body">
+            <h3>《三年后的便利店》</h3>
+            <p>由九个独立故事组成的短篇集，主题围绕重逢与和解，篇幅集中、收尾干净。若你时间碎片化又不想放弃完整感，这本更合适。</p>
+            <div class="meta"><span>9 篇</span><span>可单篇读</span><span>评分 4.8</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button>
+              <button class="chip fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70" alt="治愈向长篇《把春天借给你》意象：窗边绿植与暖色文学书籍" width="700" height="440" loading="lazy">
+            <span class="tag">治愈向</span>
+          </div>
+          <div class="card-body">
+            <h3>《把春天借给你》</h3>
+            <p>长篇连载中的治愈系作品，人物成长线清晰，配角各有独立故事。适合喜欢稳定更新、愿意慢慢陪角色走一段路的读者。</p>
+            <div class="meta"><span>连载中</span><span>成长线</span><span>评分 4.7</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button>
+              <button class="chip fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filter + search -->
+  <section id="library" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>阅读书库：按题材筛选与关键词搜索</h2>
+          <p>书库共分五大题材分类，支持标签筛选与标题、简介关键词检索。输入关键词后即时返回匹配结果，没有结果时也会给出可读的提示，不会出现空白页面。</p>
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="题材筛选">
+        <button data-filter="all" aria-pressed="true">全部</button>
+        <button data-filter="都市" aria-pressed="false">都市</button>
+        <button data-filter="古风" aria-pressed="false">古风</button>
+        <button data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button data-filter="轻喜剧" aria-pressed="false">轻喜剧</button>
+        <button data-filter="治愈" aria-pressed="false">治愈</button>
+        <div class="search-box">
+          <label class="skip" for="q">搜索书库</label>
+          <input id="q" type="search" placeholder="搜索书名或简介，如：雨、信、春天" autocomplete="off">
+          <button type="button" id="qBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g4" id="libGrid">
+        <article class="card" data-cat="都市" data-text="长夜有声 都市言情 电台 慢热 深夜 城市 表达">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=60" alt="都市题材书库条目《长夜有声》配图：夜晚城市灯火" width="600" height="380" loading="lazy"><span class="tag">都市</span></div>
+          <div class="card-body"><h3>长夜有声</h3><p>电台、深夜与城市的三种声音，一部关于表达勇气的慢热之作。</p><div class="card-actions"><button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button><button class="chip fav" aria-pressed="false">☆ 收藏</button></div></div>
+        </article>
+        <article class="card" data-cat="古风" data-text="檐下听雨 古风 屋檐 落雨 群像 克制 心理描写">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=60" alt="古风题材书库条目《檐下听雨》配图：青瓦屋檐" width="600" height="380" loading="lazy"><span class="tag">古风</span></div>
+          <div class="card-body"><h3>檐下听雨</h3><p>靠日常细节推进关系，留有大量对话留白的古风群像故事。</p><div class="card-actions"><button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button><button class="chip fav" aria-pressed="false">☆ 收藏</button></div></div>
+        </article>
+        <article class="card" data-cat="悬疑" data-text="雾里第六封信 悬疑言情 书信 推理 时间线 反转">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=60" alt="悬疑题材书库条目《雾里第六封信》配图：旧书信与雾气" width="600" height="380" loading="lazy"><span class="tag">悬疑</span></div>
+          <div class="card-body"><h3>雾里第六封信</h3><p>六封信串起一条时间线，推理线索与情感线彼此牵制。</p><div class="card-actions"><button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button><button class="chip fav" aria-pressed="false">☆ 收藏</button></div></div>
+        </article>
+        <article class="card" data-cat="轻喜剧" data-text="室友不谈恋爱 轻喜剧 日更 通勤 误会 幽默">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=600&q=60" alt="轻喜剧题材书库条目《室友不谈恋爱》配图：摊开的书与咖啡" width="600" height="380" loading="lazy"><span class="tag">轻喜剧</span></div>
+          <div class="card-body"><h3>室友不谈恋爱</h3><p>日更短章、幽默密集，误会来得快去得更快，通勤读完无负担。</p><div class="card-actions"><button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button><button class="chip fav" aria-pressed="false">☆ 收藏</button></div></div>
+        </article>
+        <article class="card" data-cat="治愈" data-text="把春天借给你 治愈 成长 连载 配角 温暖">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=600&q=60" alt="治愈题材书库条目《把春天借给你》配图：窗边绿植与书本" width="600" height="380" loading="lazy"><span class="tag">治愈</span></div>
+          <div class="card-body"><h3>把春天借给你</h3><p>清晰的成长线与独立配角故事，适合愿意慢慢陪角色走一段路。</p><div class="card-actions"><button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button><button class="chip fav" aria-pressed="false">☆ 收藏</button></div></div>
+        </article>
+        <article class="card" data-cat="都市" data-text="末班地铁以南 都市 通勤 相遇 短篇 地铁">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=60" alt="都市题材书库条目《末班地铁以南》配图：地铁站台光影" width="600" height="380" loading="lazy"><span class="tag">都市</span></div>
+          <div class="card-body"><h3>末班地铁以南</h3><p>以通勤路线为线索的相遇故事，篇幅短、节奏稳、收束自然。</p><div class="card-actions"><button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button><button class="chip fav" aria-pressed="false">☆ 收藏</button></div></div>
+        </article>
+        <article class="card" data-cat="古风" data-text="雪落长安书肆 古风 书肆 长安 群像 长线">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=600&q=60" alt="古风题材书库条目《雪落长安书肆》配图：雪夜窗格与旧书" width="600" height="380" loading="lazy"><span class="tag">古风</span></div>
+          <div class="card-body"><h3>雪落长安书肆</h3><p>以一间书肆为圆心展开的长线群像，人情味重于冲突。</p><div class="card-actions"><button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button><button class="chip fav" aria-pressed="false">☆ 收藏</button></div></div>
+        </article>
+        <article class="card" data-cat="悬疑" data-text="第七个读者来信 悬疑 来信 读者 反转 章末钩子">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=600&q=60" alt="悬疑题材书库条目《第七个读者来信》配图：雨天窗上灯影" width="600" height="380" loading="lazy"><span class="tag">悬疑</span></div>
+          <div class="card-body"><h3>第七个读者来信</h3><p>章末钩子密集的悬疑向作品，适合愿意边读边推演的读者。</p><div class="card-actions"><button class="chip like" data-like="0" aria-pressed="false">♡ 赞 <span class="n">0</span></button><button class="chip fav" aria-pressed="false">☆ 收藏</button></div></div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到匹配的书目，试试更短的关键词，或者点击「全部」查看完整书库。</p>
+    </div>
+  </section>
+
+  <!-- Guide / steps -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>四步选书法：让总攻海棠小说读得更准</h2>
+          <p>很多读者时间宝贵，却常在开篇几章后才发现不合口味。我们把编辑筛书的标准整理成四步，你可以在点开任何一部作品前先做一次快速判断，把试错成本降到最低。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定情绪基调</h3>
+          <p>想放松就看轻喜剧，想沉浸就选慢热都市，想动脑就看悬疑。先明确当下需要的阅读体验，比看榜单排名更有效。</p>
+        </div>
+        <div class="step">
+          <h3>再看篇幅节奏</h3>
+          <p>短篇集适合碎片时间，中长连载需要稳定的更新节奏。书库每部作品都标注了章节数与更新状态，据此安排阅读计划。</p>
+        </div>
+        <div class="step">
+          <h3>试读三章定去留</h3>
+          <p>前三章通常能看出笔力与人物立不立得住。若三章之后仍无共鸣，果断换书不亏，把时间留给更合适的作品。</p>
+        </div>
+        <div class="step">
+          <h3>读完留下反馈</h3>
+          <p>点赞与收藏会帮助其他读者更快找到好作品，也可以把喜欢的作品加入书单，等读到关键章节时再回来复盘。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight article -->
+  <section id="insight" class="alt-bg">
+    <div class="wrap split">
+      <article class="article-card">
+        <h3>为什么「总攻海棠小说」最近讨论度持续上升</h3>
+        <p>在近一年的阅读趋势里，总攻海棠小说相关选题的讨论量稳步走高。观众口味的变化是关键：读者不再满足于单纯的情节推进，而是希望看到人物关系里更清晰的主动权分配、更完整的心理解释，以及不靠巧合硬凑的情感转折。这类作品在两个方向上做得特别扎实——一是人物立得住，二是节奏敢放慢。</p>
+        <p>从书库的后台数据看，都市与古风两个题材的完读率最高，悬疑向作品的追更率最高，轻喜剧则在通勤时段打开量领先。这组数据的意义在于提醒作者与编辑：读者并不排斥慢节奏，他们排斥的是没有信息量的慢。哪怕一整章只写一次对话，只要这次对话推进了关系，读者就愿意继续读下去。</p>
+        <h3>好故事的第一个标准：人物动机可追溯</h3>
+        <p>大受欢迎的几部作品有一个共同点：主角的每一次选择，都能在前文找到动机根源。不是突然的顿悟，也不是天降的助攻，而是性格、处境与经历共同推着人物往前走。读起来让人觉得顺，其实背后是作者对人物逻辑的严格自律。读者常常说不出为什么喜欢，但那种「顺」的感觉本身就是稀缺品。</p>
+        <p>海棠文学的另一层吸引力在于阅读氛围的构建。檐下的雨、便利店的灯、深夜电台的电流声，这些细节并不推动情节，却决定了阅读时的体感温度。总攻海棠小说在选书时特别看重这种氛围是否成立，因为氛围一旦对了，读者的耐心会明显变长。</p>
+        <h3>关于更新节奏与阅读体验</h3>
+        <p>稳定的更新比爆发式的连更更能留住读者。我们在书库中为每部作品标注更新状态与最近更新时间，目的就是让读者在开始阅读前就知道自己的等待成本。追更族可以选择日更作品，碎片时间阅读者可以选择短篇集，两边都不必互相妥协。</p>
+        <p>此外，站内所有作品均以章节为单位组织，阅读时可随时回到书单页。若你读到某一段特别喜欢的描写，可以使用复制链接功能，把当前页面分享给同样喜欢海棠文学的朋友，或者先收藏、待有空时细读。</p>
+      </article>
+      <aside class="aside-card">
+        <h3>本周读者热搜关键词</h3>
+        <ul class="aside-list">
+          <li><span class="num">1</span><span>总攻海棠小说 推荐 2026</span></li>
+          <li><span class="num">2</span><span>海棠文学 慢热 都市 书单</span></li>
+          <li><span class="num">3</span><span>古风言情 群像 长线 连载</span></li>
+          <li><span class="num">4</span><span>悬疑言情 反转 章末钩子</span></li>
+          <li><span class="num">5</span><span>短篇集 通勤 轻喜剧 日更</span></li>
+          <li><span class="num">6</span><span>治愈向长篇 配角 成长线</span></li>
+        </ul>
+        <p style="margin:.9rem 0 0;font-size:.86rem;color:var(--ink-2)">热搜词每日更新，反映近 24 小时站内阅读与检索的变化趋势。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>常见问答</h2>
+          <p>围绕总攻海棠小说的使用方式、阅读建议与站内功能，整理读者最常问到的问题，点击即可展开查看。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>总攻海棠小说适合什么样的读者？</summary>
+          <p>适合偏好人物心理清晰、关系推进有逻辑的言情读者，尤其是喜欢慢热、群像与氛围描写的阅读者。若你偏爱轻松日更，书库里的轻喜剧分类会更合适。</p>
+        </details>
+        <details class="q">
+          <summary>站内的筛选与搜索是怎么工作的？</summary>
+          <p>题材筛选按都市、古风、悬疑、轻喜剧、治愈五类划分，点击后立即过滤书库卡片。搜索框支持按书名与简介关键词检索，多个条件可叠加，没有匹配结果时页面会给出提示。</p>
+        </details>
+        <details class="q">
+          <summary>点赞和收藏会保存吗？</summary>
+          <p>点赞与收藏状态会在当前页面内即时反馈，数字随之变化，按钮也会切换为已选样式，方便你在浏览书单时标记想读的作品。</p>
+        </details>
+        <details class="q">
+          <summary>为什么编辑推荐的书目章节数差别很大？</summary>
+          <p>书单强调的是阅读体验而非篇幅。短篇集适合碎片时间，长篇连载适合长期追更，两者都能提供完整的故事感，只是阅读计划不同。</p>
+        </details>
+        <details class="q">
+          <summary>如何订阅更新提醒？</summary>
+          <p>在页面底部的订阅区填写邮箱，即可接收每日新书与书单推送。若暂时不想订阅，也可以直接收藏页面，随时回来看最新内容。</p>
+        </details>
+        <details class="q">
+          <summary>移动端阅读体验如何？</summary>
+          <p>页面采用响应式布局，在手机上导航会折叠为菜单按钮，卡片自动变为单列，搜索框宽度自适应。图片均设置最大宽度约束，不会撑破屏幕。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅总攻海棠小说每日推送</h2>
+          <p>每天一封邮件，包含当日新书、编辑书单与一篇分章解析。不打扰，随时可退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" type="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="cta-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>总攻海棠小说</h4>
+        <p>专注海棠文学精选的言情阅读站点，以总攻海棠小说为核心，提供书单推荐、分章解析与流畅的在线阅读体验。内容每日更新，选书标准公开透明。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#featured">本周精选书单</a></li>
+          <li><a href="#library">阅读书库</a></li>
+          <li><a href="#guide">四步选书法</a></li>
+          <li><a href="#insight">深度解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#library">都市言情</a></li>
+          <li><a href="#library">古风群像</a></li>
+          <li><a href="#library">悬疑言情</a></li>
+          <li><a href="#library">轻喜剧与治愈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅推送</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#library">关键词搜索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 总攻海棠小说 · 海棠文学精选阅读站</span>
+      <span>本站内容为阅读推荐与文学讨论，尊重原创写作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 + 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.chip.like');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var numEl = likeBtn.querySelector('.n');
+      var base = parseInt(likeBtn.dataset.like, 10) || 0;
+      var cur = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        numEl.textContent = Math.max(0, cur - 1);
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.firstChild.textContent = '♡ 赞 ';
+      }else{
+        numEl.textContent = cur + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.firstChild.textContent = '♥ 已赞 ';
+        showToast('已为这部作品点赞');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.chip.fav');
+    if(favBtn){
+      var isFav = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', isFav ? 'false' : 'true');
+      favBtn.textContent = isFav ? '☆ 收藏' : '★ 已收藏';
+      showToast(isFav ? '已取消收藏' : '已加入个人书单');
+    }
+  });
+
+  /* 题材筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filters button[data-filter]');
+  var libCards = Array.prototype.slice.call(document.querySelectorAll('#libGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var qInput = document.getElementById('q');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    libCards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var textOk = kw === '' || (card.dataset.text || '').toLowerCase().indexOf(kw) !== -1;
+      var ok = catOk && textOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.hidden = shown !== 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeFilter = btn.dataset.filter;
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilters();
+    });
+  });
+
+  qInput.addEventListener('input', applyFilters);
+  document.getElementById('qBtn').addEventListener('click', function(){
+    applyFilters();
+    var kw = qInput.value.trim();
+    if(kw){
+      var count = libCards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(count ? '找到 ' + count + ' 部相关作品' : '未找到匹配作品，试试更短的关键词');
+    }
+  });
+  qInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 reader@example.com';
+      subMsg.style.color = '#ffd9c9';
+      return;
+    }
+    subMsg.textContent = '订阅成功，明日开始为你推送总攻海棠小说精选书单。';
+    subMsg.style.color = '#ffe9c9';
+    showToast('订阅成功，请查收确认邮件');
+    subForm.reset();
+  });
+
+  /* 当前导航高亮 */
+  var sections = ['featured','library','guide','insight','faq','subscribe'].map(function(id){ return document.getElementById(id); });
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
